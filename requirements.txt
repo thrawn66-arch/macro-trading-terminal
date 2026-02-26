@@ -1,0 +1,35 @@
+# ============================================================
+# Trading News Dashboard — Dependencies
+# ============================================================
+# Install with: pip install -r requirements.txt
+
+# ── Core UI Framework ────────────────────────────────────────
+streamlit>=1.32.0
+
+# ── TradingView Chart Integration ────────────────────────────
+# Wraps TradingView's official Lightweight Charts JS library
+streamlit-lightweight-charts>=0.7.3
+
+# ── Data Fetching & Processing ───────────────────────────────
+pandas>=2.0.0
+numpy>=1.24.0
+requests>=2.31.0
+yfinance>=0.2.36          # Free OHLCV price data for all assets
+
+# ── NLP & Sentiment Analysis ─────────────────────────────────
+vaderSentiment>=3.3.2     # Fast rule-based financial sentiment (no GPU needed)
+
+# ── News API Clients ─────────────────────────────────────────
+newsapi-python>=0.2.7     # NewsAPI.org client
+finnhub-python>=2.4.19    # Finnhub.io client
+
+# ── Webhook Server (FastAPI) ─────────────────────────────────
+fastapi>=0.110.0
+uvicorn[standard]>=0.27.0
+python-multipart>=0.0.9   # Required for FastAPI form data
+httpx>=0.27.0             # Async HTTP client
+
+# ── Utilities ────────────────────────────────────────────────
+python-dotenv>=1.0.1      # Load .env API keys
+plotly>=5.18.0            # Gauge chart for Market Mood Meter
+schedule>=1.2.1           # Optional: background job scheduling
